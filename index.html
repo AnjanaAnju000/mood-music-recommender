@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood Recommender</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- =========================
+🎥 CUTSCENE VIDEO LAYER (FULL SCREEN)
+========================= -->
+<div id="cutscene-container">
+    <video id="cutscene-video" muted playsinline preload="auto"></video>
+</div>
+
+<!-- =========================
+🎬 ANIME BACKGROUND STAGE
+========================= -->
+<div id="anime-stage"></div>
+
+<!-- =========================
+🌙 THEME BUTTON
+========================= -->
+<button id="themeBtn" class="theme-btn" onclick="changeTheme()">🌙</button>
+
+<!-- =========================
+🔥 MAIN UI CONTAINER
+========================= -->
+<div class="main-box">
+
+    <h1>🎧 Mood Recommender</h1>
+    <p class="subtitle">Let your emotions guide your vibe</p>
+
+    <!-- INPUT AREA -->
+    <div class="input-box">
+        <textarea id="userInput" placeholder="How are you feeling today?" rows="4"></textarea>
+
+        <div class="action-buttons">
+            <button onclick="getMood('happy')">Analyze Mood</button>
+        </div>
+    </div>
+
+    <!-- QUICK MOODS -->
+    <div class="buttons">
+        <button onclick="getMood('happy')">😊 Happy</button>
+        <button onclick="getMood('sad')">😢 Sad</button>
+        <button onclick="getMood('relaxing')">🌿 Relaxing</button>
+        <button onclick="getMood('angry')">😡 Angry</button>
+        <button onclick="getMood('alone')">🌙 Alone</button>
+    </div>
+
+</div>
+
+<!-- =========================
+⏳ LOADER
+========================= -->
+<div id="loader" class="loader">Loading...</div>
+
+<!-- =========================
+📦 RESULT AREA
+========================= -->
+<div id="result" class="container"></div>
+
+<!-- =========================
+JS FILE LINK (IMPORTANT)
+========================= -->
+<script src="script.js"></script>
+
+</body>
+</html>
